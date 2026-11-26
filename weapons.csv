@@ -1,0 +1,58 @@
+weapon_no,name,cargo_index,damage_GJ,energy_GW,range_km,psionic_pct,particle_pct,inertial_pct,energy_pct,total_pct,class,cargo_m3
+1,Dirk,1000,5,50,250000,0,0,0,100,100,Energy,40
+2,Scimitar,1001,8,75,275000,0,0,0,100,100,Energy,70
+3,Broadsword,1002,16,80,285000,0,0,0,100,100,Energy,120
+4,Claymore,1003,24,100,300000,0,0,0,100,100,Energy,200
+5,Blackjack,1004,5,60,200000,0,7,0,93,100,Energy (heavy),100
+6,Whip,1005,11,70,250000,0,6,0,94,100,Energy (heavy),180
+7,Flail,1006,24,80,300000,0,4,7,89,100,Energy (heavy),300
+8,Short Bow,1007,6,60,100000,0,0,100,0,100,Inertial,80
+9,Long Bow,1008,12,75,200000,0,0,100,0,100,Inertial,150
+10,Ballista,1009,18,120,220000,0,0,100,0,100,Inertial,270
+11,Hvy. Ballista,1010,26,150,275000,0,0,100,0,100,Inertial,300
+12,Arquebus,1011,35,175,325000,0,0,100,0,100,Inertial,230
+13,Tnglor Eggs,1012,50,500,300000,30,20,23,27,100,Mixed,150
+14,Needlers,1013,35,550,150000,0,50,50,0,100,Mixed,180
+15,Caltrops,1014,50,575,175000,0,0,100,0,100,Inertial,200
+16,Gyroid Cannons,1015,38,100,350000,0,0,50,50,100,Mixed,100
+17,Hive,1016,14,500,375000,2,48,5,45,100,Mixed,250
+18,Dopplegangers,1017,23,900,300000,96,0,0,4,100,Psionic (heavy),70
+19,Grav-Pulse Launcher,1018,50,500,275000,0,0,76,24,100,Inertial (heavy),500
+20,Ochre Embryons,1019,15,50,400000,54,41,0,0,95,Mixed,45
+21,Ego Neurosynth,1020,10,806,200000,100,0,0,0,100,Psionic,20
+22,Id Psychosynth,1021,20,1100,300000,100,0,0,0,100,Psionic,50
+23,Syntax Immobilizers,1022,30,2000,300000,100,0,0,0,100,Psionic,110
+24,Cyrexin Psychotrope,1023,40,3500,350000,100,0,0,0,100,Psionic,250
+25,Foom Cannon,1024,75,1350,75000,31,0,5,64,100,Mixed,200
+26,Light Raizor,1025,75,200,30000,0,0,63,37,100,Mixed,50
+27,Dual Raizor,1026,150,334,50000,0,0,60,40,100,Mixed,90
+28,Gatling Raizor,1027,200,400,45000,0,0,63,37,100,Mixed,150
+29,Electron Guerrloid,1028,70,50,25000,0,98,0,2,100,Particle (heavy),100
+30,Neutron Guerrloid,1029,80,262,50000,0,94,0,6,100,Particle (heavy),130
+31,Positron Guerrloid,1030,100,300,60000,0,96,0,4,100,Particle (heavy),170
+32,Heavy Ion Guerrloid,1031,120,502,75000,0,97,0,3,100,Particle (heavy),220
+33,Hydra Pulse Array,1032,150,800,85000,7,5,0,88,100,Energy (heavy),280
+34,Null Pulse Cannon,1033,200,900,125000,0,14,0,86,100,Energy (heavy),350
+35,Thynne Vortex,1034,160,450,200000,32,0,0,68,100,Mixed,320
+36,Sling of David,1035,600,2000,15000,46,0,54,0,100,Mixed,270
+37,Death Weave,1036,240,5000,200000,77,0,0,23,100,Psionic (heavy),420
+38,Dogath Buoy,1037,285,500,20000,78,22,0,0,100,Psionic (heavy),60
+39,Disruptor Cannon,1038,280,800,80000,23,0,0,77,100,Energy (heavy),180
+40,Imbreth Leech,1039,50,200,100000,75,0,25,0,100,Psionic (heavy),30
+41,Guerrloid Grapple,1040,150,487,150000,0,78,4,18,100,Particle (heavy),270
+42,Kyn-pox Ichor,1041,55,400,350000,95,0,2,3,100,Psionic (heavy),90
+43,Corse Grenades,1042,500,1000,10000,0,56,44,0,100,Mixed,20
+44,Heavy Corse Grenade,1043,1000,2200,10000,0,54,46,0,100,Mixed,80
+45,Doom Gate,1044,400,630,75000,76,7,8,9,100,Psionic (heavy),570
+46,PyroSnare,1045,280,700,100000,0,3,2,95,100,Energy (heavy),240
+47,Thaumaturge,1046,360,700,80000,0,6,4,90,100,Energy (heavy),480
+48,Shade Ward,1047,160,450,200000,78,3,3,16,100,Psionic (heavy),320
+49,Catapulse Battery,1048,95,300,220000,5,4,6,85,100,Energy (heavy),120
+50,Shadow Kiss,1049,280,300,150000,74,6,4,16,100,Psionic (heavy),10
+51,Chain Flail,1050,64,200,175000,0,26,64,10,100,Mixed,210
+52,Philosopher's Stone,1051,320,6000,100000,46,0,0,54,100,Mixed,360
+53,Wolf Wand,1052,100,250,120000,65,5,6,24,100,Mixed,300
+54,Purgature,1053,168,510,200000,67,27,0,6,100,Mixed,200
+55,Bolt Glyph,1054,300,1550,200000,34,0,31,25,90,Mixed,90
+56,Wrath of Shiva,1055,1280,3000,230000,26,0,36,38,100,Mixed,400
+57,Mobius Device,1056,6400,6450,250000,25,25,25,25,100,Mixed,550

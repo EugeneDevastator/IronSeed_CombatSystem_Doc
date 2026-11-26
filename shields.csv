@@ -1,0 +1,15 @@
+shield_id,name,category,protection_GJ,energy_GW_at_100pct,psionic_pct,particle_pct,inertial_pct,energy_pct,cargo_m3
+1500,Unknown Shield,none,0,0,0,0,0,0,0
+1501,Reflective Hull,passive armor,50,0,0,33,33,34,500
+1502,Quarter Shields,powered shield,100,100,0,26,34,40,70
+1503,Binary Shield,powered shield,225,175,0,25,39,36,110
+1504,Torus Shield,powered shield,350,250,16,37,25,22,160
+1505,Helical Field,powered shield,650,500,26,27,35,22,210
+1506,Stasis Generator,powered shield,1000,750,28,34,26,22,250
+1507,Null Stasis Array,powered shield,2000,900,32,26,26,26,280
+1508,NeuroNull Array,powered shield,4500,1000,40,26,22,22,300
+1509,Terminex Projection,powered shield,7500,1100,37,25,11,27,310
+1510,Shift Distortion,powered shield,9000,1500,29,26,20,25,350
+1511,Inertial Barrier,powered shield,12000,2000,25,20,37,18,350
+1512,MultiPhase Inverter,powered shield,18000,3000,24,26,27,23,200
+1513,Temporal Anchor,powered shield,20000,5000,25,25,25,25,150
